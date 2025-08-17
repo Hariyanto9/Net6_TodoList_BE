@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "5LwaIvxtAcHHVa/WNajMAMCgq3pyMeGpuSLv685CJ34=",
+  "Source": "TodoApi_WithFrontEnd",
+  "BasePath": "_content/TodoApi_WithFrontEnd",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

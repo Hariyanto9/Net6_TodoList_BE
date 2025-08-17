@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "dgSpecHash": "xSrVrtqDmfl6Pk1/ngJQMMnh6eiV8oWmtJkxRQXnPjZGAOG04ilvskjp8SJDYA3ZjBSZQMSju9iLVhz//7B9Gw==",
+  "success": true,
+  "projectFilePath": "D:\\Workspace\\Source code\\Latihan\\TodoApi_WithFrontEnd\\TodoApi_WithFrontEnd\\TodoApi_WithFrontEnd.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\istagihari010906\\.nuget\\packages\\microsoft.extensions.apidescription.server\\6.0.5\\microsoft.extensions.apidescription.server.6.0.5.nupkg.sha512",
+    "C:\\Users\\istagihari010906\\.nuget\\packages\\microsoft.openapi\\1.6.14\\microsoft.openapi.1.6.14.nupkg.sha512",
+    "C:\\Users\\istagihari010906\\.nuget\\packages\\swashbuckle.aspnetcore\\6.9.0\\swashbuckle.aspnetcore.6.9.0.nupkg.sha512",
+    "C:\\Users\\istagihari010906\\.nuget\\packages\\swashbuckle.aspnetcore.swagger\\6.9.0\\swashbuckle.aspnetcore.swagger.6.9.0.nupkg.sha512",
+    "C:\\Users\\istagihari010906\\.nuget\\packages\\swashbuckle.aspnetcore.swaggergen\\6.9.0\\swashbuckle.aspnetcore.swaggergen.6.9.0.nupkg.sha512",
+    "C:\\Users\\istagihari010906\\.nuget\\packages\\swashbuckle.aspnetcore.swaggerui\\6.9.0\\swashbuckle.aspnetcore.swaggerui.6.9.0.nupkg.sha512"
+  ],
+  "logs": []
+}
